@@ -1,0 +1,14 @@
+{
+  "name": "sage-test-delegation",
+  "version": "1.0.0",
+  "description": "Test delegation project for Sage v3",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
